@@ -2,9 +2,9 @@
 # VERSION and the checksums are bumped by scripts/update after verifying the release signature.
 FROM alpine:3.24 AS fetch
 ARG TARGETARCH
-ARG VERSION=1.10.3
-ARG SHA256_AMD64=3d78e3ffc17f9e6eca7fcd3acc439f2252060532eb457cf17f2747fed4cc6751
-ARG SHA256_ARM64=822c1ea1da7dd3a2a7f98da6d93b95359b5b9b0e302b8535bea377a2441e596f
+ARG VERSION=1.11.0
+ARG SHA256_AMD64=91b92c9d44c801b5c3c414dd73ea5f7c2da5f066aaf21e45dcba4fcac1a22c5a
+ARG SHA256_ARM64=f6b57651fd547f7b613cc51a7b32d8cf08ed675a6a2efc6bc75fe489d4dd51ca
 RUN apk add --no-cache curl xz
 WORKDIR /dl
 RUN set -eu; \
